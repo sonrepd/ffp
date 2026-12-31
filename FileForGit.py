@@ -1,6 +1,6 @@
 def main():
-    name = "Daniil"
-    age = 20
+    name = "Pavel"
+    age = 34
     if age >= 18:
         print(f"{name} is {age} years old.")
     else:
